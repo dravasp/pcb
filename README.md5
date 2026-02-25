@@ -1,3 +1,6 @@
+Documentation for PCB Manufacturing towards GPU, Dual CPU ATX Motherboard Design, and Modular PSU Components
+
+
 1. *Nanowire Synthesis Process Flow Diagram*
     - Illustrating the polyol process, solvothermal synthesis, and template-assisted synthesis methods
 2. *Nanowire Dispersion Process Flow Diagram*
@@ -719,7 +722,7 @@ Here's a detailed step-by-step guide on how to configure the nanowire array, set
 
 *Configuring the Nanowire Array*
 
-1. *Determine the nanowire array configuration*: Determine the number of nanowires, their diameter, and their spacing. This information is typically provided by the GPU manufacturer.
+1. *Determine the nanowire array configuration*: Determine the number of nanowires, their diameter, and their spacing.
 2. *Set the nanowire array voltage*: Set the voltage applied to the nanowire array to the recommended value. This voltage is typically in the range of 0.5-1.5V.
 3. *Configure the nanowire array timing*: Configure the timing of the nanowire array, including the pulse width and pulse frequency.
 4. *Enable the nanowire array*: Enable the nanowire array by setting the enable bit in the GPU's control register.
