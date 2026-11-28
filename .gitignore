@@ -1,0 +1,14 @@
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vs/
+bin/
+obj/
+node_modules/
+.env
+.env.*
+!.env.example
